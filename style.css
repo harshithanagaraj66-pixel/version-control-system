@@ -33,3 +33,15 @@ button {
     padding: 10px;
     cursor: pointer;
 }
+
+.search-box {
+    margin-top: 15px;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
